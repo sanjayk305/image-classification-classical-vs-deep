@@ -1,0 +1,88 @@
+{
+  "bow_sift": {
+    "accuracy": 0.252,
+    "recall_per_class": {
+      "frying pan": 0.21,
+      "fur coat": 0.03,
+      "kimono": 0.09,
+      "lawn mower": 0.11,
+      "lifeboat": 0.33,
+      "maypole": 0.38,
+      "picket fence": 0.3,
+      "pole": 0.22,
+      "potter's wheel": 0.1,
+      "stopwatch": 0.41,
+      "viaduct": 0.39,
+      "comic book": 0.53,
+      "mashed potato": 0.22,
+      "lemon": 0.27,
+      "cliff": 0.19
+    }
+  },
+  "bow_orb": {
+    "accuracy": 0.0727
+  },
+  "mlp": {
+    "accuracy": 0.22,
+    "recall_per_class": {
+      "frying pan": 0.0,
+      "fur coat": 0.36,
+      "kimono": 0.0,
+      "lawn mower": 0.01,
+      "lifeboat": 0.25,
+      "maypole": 0.0,
+      "picket fence": 0.0,
+      "pole": 0.08,
+      "potter's wheel": 0.0,
+      "stopwatch": 0.62,
+      "viaduct": 0.69,
+      "comic book": 0.03,
+      "mashed potato": 0.78,
+      "lemon": 0.42,
+      "cliff": 0.06
+    },
+    "macro_f1": 0.1526
+  },
+  "cnn": {
+    "accuracy": 0.6106666666666667,
+    "recall_per_class": {
+      "frying pan": 0.55,
+      "fur coat": 0.62,
+      "kimono": 0.66,
+      "lawn mower": 0.55,
+      "lifeboat": 0.92,
+      "maypole": 0.61,
+      "picket fence": 0.47,
+      "pole": 0.45,
+      "potter's wheel": 0.43,
+      "stopwatch": 0.57,
+      "viaduct": 0.53,
+      "comic book": 0.82,
+      "mashed potato": 0.53,
+      "lemon": 0.82,
+      "cliff": 0.63
+    },
+    "macro_f1": 0.6107
+  },
+  "resnet": {
+    "accuracy": 0.7553333333333333,
+    "recall_per_class": {
+      "frying pan": 0.7,
+      "fur coat": 0.7,
+      "kimono": 0.6,
+      "lawn mower": 0.66,
+      "lifeboat": 0.89,
+      "maypole": 0.63,
+      "picket fence": 0.72,
+      "pole": 0.62,
+      "potter's wheel": 0.77,
+      "stopwatch": 0.83,
+      "viaduct": 0.77,
+      "comic book": 0.79,
+      "mashed potato": 0.83,
+      "lemon": 0.93,
+      "cliff": 0.89
+    },
+    "macro_f1": 0.7546
+  }
+}
