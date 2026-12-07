@@ -1,6 +1,6 @@
 # Hand-Crafted vs Learned Features for Image Classification
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5c3ee8) ![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5c3ee8?style=flat) ![License](https://img.shields.io/badge/license-MIT-green)
 
 How far can classical computer vision go before deep learning takes over? This project classifies 15 TinyImageNet classes (64×64 images) with five approaches. They range from a Bag-of-Visual-Words pipeline on SIFT/ORB descriptors, through an MLP and a CNN trained from scratch, to transfer learning with a pretrained ResNet18.
 
